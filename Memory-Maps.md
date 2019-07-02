@@ -1,18 +1,19 @@
 # VIRTUAL MEMORY MAP
 
-* 00400000 - OpenFirmware
-* 5FFFEFF0 - NKSystemInfo
-* 68000000 - Motorola 68K Emulator (0x100000 bytes)
+* 0x5FFFEFF0 - NKSystemInfo
+* 0x68000000 - Motorola 68K Emulator (0x100000 bytes)
+* 0xFF800000 - OpenFirmware
 
 # PHYSICAL MEMORY MAP
 
 ## Main Memory
-* 00000000 - 7FFFFFFF
+* 0x00000000 - 0x7FFFFFFF
     Mac OS 
 
-* 40000000 - Mirror of the ROM (NuBus Macs only)
+* 0x00400000 - OpenFirmware
+* 0x40000000 - Mirror of the ROM (NuBus Macs only)
  
-## PCI/Device Memory Area 80000000 - FF000000
+## PCI/Device Memory Area 0x80000000 - 0xFF000000
     
 * 0x81000000 - Video Display Device (normally)
  
@@ -33,38 +34,37 @@
 * 0xF3008900 - Audio in DMA
 * 0xF3009000 - Reserved (0x7000 bytes)
 
-* F3010000 - SCSI device registers (0x100 bytes)
-* F3011000 - MACE (serial) device registers (0x100 bytes)
-* F3012000 - SCC compatibility port (?) (0x100 bytes)
-* F3013000 - SCC MacRISC port (Serial for 0x20, then Modem for 0x20, with remaining 0xC0 unknown)
-* F3014000 - AWAC (Audio) chip device registers
-* F3015000 - SWIM3 (floppy controller) device registers
-* F3016000 - pseudo VIA1 device registers
-* F3017000 - pseudo VIA2 device registers
+* 0xF3010000 - SCSI device registers (0x100 bytes)
+* 0xF3011000 - MACE (serial) device registers (0x100 bytes)
+* 0xF3012000 - SCC compatibility port (?) (0x100 bytes)
+* 0xF3013000 - SCC MacRISC port (Serial for 0x20, then Modem for 0x20, with remaining 0xC0 unknown)
+* 0xF3014000 - AWAC (Audio) chip device registers
+* 0xF3015000 - SWIM3 (floppy controller) device registers
+* 0xF3016000 - pseudo VIA1 device registers
+* 0xF3017000 - pseudo VIA2 device registers
 
-* F3020000 - Heathrow ATA
+* 0xF3020000 - Heathrow ATA
 
-* F3040000 - F037FFFF - Open PIC
+* 0xF3040000 - 0xF037FFFF - Open PIC
 
-* F8000000 - Hammerhead memory controller registers (0x1000000 bytes)
+* 0xF8000000 - Hammerhead memory controller registers (0x1000000 bytes)
 
-* FE010000 - 53C875 Hard Drive Controller
+* 0xFE010000 - 53C875 Hard Drive Controller
 
-* FE000000 - Grackle Low/Base (0x10000 bytes)
-* FEC00000 - Grackle Middle (0x1000 bytes)
-* FEE00000 - Grackle High (0x1000 bytes)
+* 0xFE000000 - Grackle Low/Base (0x10000 bytes)
+* 0xFEC00000 - Grackle Middle (0x1000 bytes)
+* 0xFEE00000 - Grackle High (0x1000 bytes)
 
-## ROM / Misc Area (FF000000 - FFFFFFFF)
-* FF000000 - ?
-* FF800000 - OpenFirmware
+## ROM / Misc Area (0xFF000000 - 0xFFFFFFFF)
+* 0xFF000000 - ?
 
-* FFC00000 - FFFFFFFF
+* 0xFFC00000 - 0xFFFFFFFF
     Mac OS ROM Area
 
-* * FFC00000 - FFEFFFFF - 68k Code Area
+* * 0xFFC00000 - 0xFFEFFFFF - 68k Code Area
 
     (below addresses apply to Old World ROMs)
 
-* * FFF00100 - Reset Area (where the ROM begins executing)
-* * FFF10000 - Nanokernel Code
-* * FFF20000 - HW Init
+* * 0xFFF00100 - Reset Area (where the ROM begins executing)
+* * 0xFFF10000 - Nanokernel Code
+* * 0xFFF20000 - HW Init
