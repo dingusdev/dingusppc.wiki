@@ -51,9 +51,9 @@
 
 * 0xFE010000 - 53C875 Hard Drive Controller
 
-* 0xFE000000 - Grackle Low/Base (0x10000 bytes)
-* 0xFEC00000 - Grackle Middle (0x1000 bytes)
-* 0xFEE00000 - Grackle High (0x1000 bytes)
+* 0xFE000000 - Grackle Low/Base
+* 0xFEC00000 - Grackle CONFIG_ADDR (0x4 bytes, all redirected to 0xXXXXXCF8)
+* 0xFEE00000 - Grackle CONFIG_DATA (0x4 bytes, all redirected to 0xXXXXXCFF)
 
 ## ROM / Misc Area (0xFF000000 - 0xFFFFFFFF)
 * 0xFF000000 - ?
