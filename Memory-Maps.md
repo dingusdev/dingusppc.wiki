@@ -1,8 +1,14 @@
 # VIRTUAL MEMORY MAP
 
+* 0x5FFFE000 - InfoRecord
 * 0x5FFFEFF0 - NKSystemInfo
 * 0x68000000 - Motorola 68K Emulator (0x100000 bytes)
+** 0x68060000 - Emulator Code
+** 0x68080000 - Opcode Dispatch Table
+** 0x68FFE000 - KernelData
+** 0x68FFF000 - EmulatorData
 * 0xFF800000 - OpenFirmware
+* 0xFFF0C000 - HardwarePriv
 
 # PHYSICAL MEMORY MAP
 
