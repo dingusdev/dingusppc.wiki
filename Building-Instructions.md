@@ -4,7 +4,8 @@ Since this program requires threading to work, please use POSIX threads when mak
 
 Three different build files are available - makefile, CMakeLists.txt, and a CodeBlocks project file.
 
-==makefile==
+# makefile
+
 Run the following command:
 
  sudo apt-get install build-essential
