@@ -12,14 +12,27 @@
 
 # PHYSICAL MEMORY MAP
 
-## Main Memory
+##NuBus Power Macs
+
+(Sourced Heavily from: http://mess.redump.net/mess/driver_info/mac_technical_notes)
+
+* 0x00000000 - 0x3FFFFFFF - Main Memory
+* 0x40000000 - 0x4FFFFFFF - ROM Mirrors
+* 0x50000000 - 0x5FFFFFFF - IO Devices
+* 0x60000000 - 0xEFFFFFFF - NuBus “super slot” space
+* 0xF1000000 - 0xFFBFFFFF = NuBus “standard slot” space
+* 0xFFC00000 - 0xFFFFFFFF = ROM
+
+##PCI Power Macs
+
+### Main Memory
 * 0x00000000 - 0x7FFFFFFF
     Mac OS 
 
 * 0x00400000 - OpenFirmware
 * 0x40000000 - Mirror of the ROM (NuBus Macs only)
  
-## PCI/Device Memory Area 0x80000000 - 0xFF000000
+### PCI/Device Memory Area 0x80000000 - 0xFF000000
     
 * 0x81000000 - Video Display Device (normally)
  
@@ -61,7 +74,7 @@
 * 0xFEC00000 - Grackle CONFIG_ADDR (0x4 bytes, all redirected to 0xXXXXXCF8)
 * 0xFEE00000 - Grackle CONFIG_DATA (0x4 bytes, all redirected to 0xXXXXXCFF)
 
-## ROM / Misc Area (0xFF000000 - 0xFFFFFFFF)
+### ROM / Misc Area (0xFF000000 - 0xFFFFFFFF)
 * 0xFF000000 - ?
 
 * 0xFFC00000 - 0xFFFFFFFF
