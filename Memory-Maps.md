@@ -12,7 +12,7 @@
 
 # PHYSICAL MEMORY MAP
 
-##NuBus Power Macs
+## NuBus Power Macs
 
 (Sourced Heavily from: http://mess.redump.net/mess/driver_info/mac_technical_notes)
 
@@ -23,7 +23,7 @@
 * 0xF1000000 - 0xFFBFFFFF = NuBus “standard slot” space
 * 0xFFC00000 - 0xFFFFFFFF = ROM
 
-##PCI Power Macs
+## PCI Power Macs
 
 ### Main Memory
 * 0x00000000 - 0x7FFFFFFF
