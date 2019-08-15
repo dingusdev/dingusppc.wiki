@@ -82,7 +82,7 @@
 * 0xFFC00000 - 0xFFFFFFFF
     Mac OS ROM Area
 
-* * 0xFFC00000 - 0xFFEFFFFF - 68k Code Area
+  * 0xFFC00000 - 0xFFEFFFFF - 68k Code Area
 
     (below addresses apply to Old World ROMs)
 
