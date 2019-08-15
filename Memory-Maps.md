@@ -3,10 +3,10 @@
 * 0x5FFFE000 - InfoRecord
 * 0x5FFFEFF0 - NKSystemInfo
 * 0x68000000 - Motorola 68K Emulator (0x100000 bytes)
-* * 0x68060000 - Emulator Code
-* * 0x68080000 - Opcode Dispatch Table
-* * 0x68FFE000 - KernelData
-* * 0x68FFF000 - EmulatorData
+  * 0x68060000 - Emulator Code
+  * 0x68080000 - Opcode Dispatch Table
+  * 0x68FFE000 - KernelData
+  * 0x68FFF000 - EmulatorData
 * 0xFF800000 - OpenFirmware
 * 0xFFF0C000 - HardwarePriv
 
@@ -19,6 +19,7 @@
 * 0x00000000 - 0x3FFFFFFF - Main Memory
 * 0x40000000 - 0x4FFFFFFF - ROM Mirrors
 * 0x50000000 - 0x5FFFFFFF - IO Devices
+   *  0x5FFFFFFC - "cpuid", really a Machine ID
 * 0x60000000 - 0xEFFFFFFF - NuBus “super slot” space
 * 0xF1000000 - 0xFFBFFFFF = NuBus “standard slot” space
 * 0xFFC00000 - 0xFFFFFFFF = ROM
@@ -30,7 +31,6 @@
     Mac OS 
 
 * 0x00400000 - OpenFirmware
-* 0x40000000 - Mirror of the ROM (NuBus Macs only)
  
 ### PCI/Device Memory Area 0x80000000 - 0xFF000000
     
@@ -77,6 +77,8 @@
 ### ROM / Misc Area (0xFF000000 - 0xFFFFFFFF)
 * 0xFF000000 - ?
 
+  *  0xFF000004 - "cpuid", really a machine ID
+
 * 0xFFC00000 - 0xFFFFFFFF
     Mac OS ROM Area
 
@@ -84,6 +86,6 @@
 
     (below addresses apply to Old World ROMs)
 
-* * 0xFFF00100 - Reset Area (where the ROM begins executing)
-* * 0xFFF10000 - Nanokernel Code
-* * 0xFFF20000 - HW Init
+  * 0xFFF00100 - Reset Area (where the ROM begins executing)
+  * 0xFFF10000 - Nanokernel Code
+  * 0xFFF20000 - HW Init
