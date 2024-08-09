@@ -9,7 +9,7 @@
 
 **devices** - Contains the implementation for the majority of the components used in Macs
 - common - Devices commonly implemented within Macs such as the DBDMA, NVRAM and Cuda
-- ethernet - Currently has stubs
+- ethernet - Currently has stubs for the Ethernet controllers
 - floppy - Implements the SWIM3 controller used to read floppies
 - ioctrl - I/O controllers
 - memctrl - Memory controllers
@@ -20,8 +20,8 @@
 
 **machines** - Contains the machines supported by DPPC
 
-**thirdparty** - Third party
-- Capstone
+**thirdparty** - Third party libraries
+- Capstone : Required for disassembling 68k code (if the option is enabled)
 - CLI11 : Used to process command line prompts
 - Loguru: Used for logging
 - SDL2
