@@ -16,3 +16,8 @@
 * https://www.artisantg.com/info/PDF__53796E657267795F56474D355F4D616E75616C.pdf
 * http://www.applelogic.org/files/Z8530UM.pdf
 * http://ftp.vim.org/NetBSD/misc/wrstuden/Apple_PDFs/
+
+# Additional Materials
+
+* https://www.cs.kau.se/cs/education/courses/davcdiss/Exjobb_2001/C2001-18.pdf
+* https://www.kernel.org/doc/ols/2003/ols2003-pages-304-314.pdf
